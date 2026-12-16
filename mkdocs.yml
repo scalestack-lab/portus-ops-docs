@@ -1,0 +1,11 @@
+site_name: Portus Ops Architecture & TCO Docs
+site_url: https://portus-ops-docs.readthedocs.io/
+theme:
+  name: readthedocs
+markdown_extensions:
+  - admonition
+  - tables
+nav:
+  - Home & Overview: index.md
+  - "White-Label AI Voice Receptionist Unit Economics: Packaging $297–$497/": white-label-ai-receptionist-unit-economics.md
+  - "ROI Calculator →": https://ops.portus.co.za/?utm_source=readthedocs&utm_medium=tech_docs&utm_campaign=portus_ops
